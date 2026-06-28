@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+.env
+
+# SQLite Database
+backend/security.db
+
+# OpenCV Generated Files
+backend/trainer/trainer.yml
+backend/trainer/labels.txt
+
+# Uploaded Images
+backend/uploads/
+
+# Temporary Images
+backend/temp.jpg
+backend/vehicle_capture.jpg
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
